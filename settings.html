@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ritesh Kadam — Computer Science and Engineering student portfolio.">
+  <title>Appearance | Ritesh Kadam</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="search-index.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="settings.html">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="loader" class="loader" hidden role="status"><span class="loader-mark">RK<span>.</span></span><span class="loader-track"></span><span>Loading portfolio</span></div>
+  <div id="progress" aria-hidden="true"></div>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="Ritesh Kadam home">RK<span>.</span></a>
+    <span class="header-name">Ritesh Kadam <span> / </span> Appearance</span>
+    <nav class="quick-nav" aria-label="Quick navigation"><a href="index.html#about">About</a><a href="index.html#skills">Skills</a><a href="projects.html">Projects</a></nav>
+    <div class="header-actions"><a class="icon-button" href="search.html" aria-label="Search portfolio">⌕</a><button class="icon-button hamburger" id="menu" aria-label="Open navigation dashboard" aria-controls="dashboard" aria-expanded="false"><span></span><span></span><span></span></button></div>
+  </header>
+  <dialog id="dashboard" class="dashboard" aria-labelledby="dashboard-title">
+    <div class="drawer-head"><div><a href="index.html" class="brand">RK<span>.</span></a><p id="dashboard-title">Navigation</p></div><button id="menu-close" class="icon-button" aria-label="Close navigation">×</button></div>
+    <a href="search.html" class="drawer-search">⌕ <span>Find anything in my portfolio</span></a>
+    <div class="menu-group"><h2>Portfolio</h2><a class="menu-link" href="index.html"><span class="menu-symbol" aria-hidden="true">⌂</span>Home<span class="menu-arrow" aria-hidden="true">↗</span></a><a class="menu-link" href="projects.html"><span class="menu-symbol" aria-hidden="true">▦</span>Projects<span class="menu-arrow" aria-hidden="true">↗</span></a><a class="menu-link" href="certificates.html"><span class="menu-symbol" aria-hidden="true">◇</span>Certificates<span class="menu-arrow" aria-hidden="true">↗</span></a><a class="menu-link" href="journey.html"><span class="menu-symbol" aria-hidden="true">↗</span>Learning journey<span class="menu-arrow" aria-hidden="true">↗</span></a><a class="menu-link" href="resume.html"><span class="menu-symbol" aria-hidden="true">▤</span>Résumé<span class="menu-arrow" aria-hidden="true">↗</span></a></div><div class="menu-group"><h2>Explore</h2><a class="menu-link" href="playground.html"><span class="menu-symbol" aria-hidden="true">‹/›</span>Code playground<span class="menu-arrow" aria-hidden="true">↗</span></a><a class="menu-link" href="gallery.html"><span class="menu-symbol" aria-hidden="true">▧</span>Gallery<span class="menu-arrow" aria-hidden="true">↗</span></a><a class="menu-link" href="contact.html"><span class="menu-symbol" aria-hidden="true">✉</span>Contact<span class="menu-arrow" aria-hidden="true">↗</span></a><a class="menu-link" href="follow.html"><span class="menu-symbol" aria-hidden="true">◎</span>Follow me<span class="menu-arrow" aria-hidden="true">↗</span></a><a class="menu-link" href="feedback.html"><span class="menu-symbol" aria-hidden="true">☆</span>Feedback<span class="menu-arrow" aria-hidden="true">↗</span></a></div><div class="menu-group"><h2>Preferences</h2><a class="menu-link" href="search.html"><span class="menu-symbol" aria-hidden="true">⌕</span>Search<span class="menu-arrow" aria-hidden="true">↗</span></a><a class="menu-link current" href="settings.html" aria-current="page"><span class="menu-symbol" aria-hidden="true">◐</span>Appearance<span class="menu-arrow" aria-hidden="true">↗</span></a></div>
+    <button class="menu-link share" type="button"><span class="menu-symbol">↗</span> Share portfolio</button>
+  </dialog>
+  <main id="main"><section class="page-intro"><a class="breadcrumb" href="index.html">Home</a><span class="crumb-divider"> / </span><span>Appearance</span><h1>Appearance<span>.</span></h1><p class="lead">Personalise the way you view my portfolio. Preferences are saved on your browser.</p></section><section class="page-content"><div class="card narrow settings"><h2>Display preferences</h2><label>Colour theme<select id="theme-setting"><option value="system">System default</option><option value="dark">Dark</option><option value="light">Light</option></select></label><label>Accent colour<select id="accent-setting"><option value="teal">Teal</option><option value="blue">Ocean blue</option><option value="violet">Violet</option><option value="amber">Amber</option></select></label><label>Text size<select id="size-setting"><option value="normal">Standard</option><option value="large">Large</option><option value="larger">Extra large</option></select></label><label class="switch"><input id="motion-setting" type="checkbox"> Reduce animations</label><button class="btn secondary" id="reset-settings">Restore defaults</button><p id="settings-status" role="status"></p></div></section></main>
+  <footer class="footer"><div><a class="brand" href="index.html">RK<span>.</span></a><p>© 2026 Ritesh Kadam · Personal portfolio</p></div><div class="footer-links"><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="follow.html">Follow me</a><a href="feedback.html">Feedback</a><button type="button" class="text-button share">Share ↗</button></div></footer>
+  <a class="back-top" href="#main" aria-label="Back to top">↑</a>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog class="viewer" id="viewer" aria-label="Full-screen photo viewer">
+    <div class="viewer-toolbar"><span id="photo-count"></span><button id="viewer-close" class="icon-button" aria-label="Close photograph">×</button></div>
+    <div class="viewer-stage"><button id="prev" class="viewer-arrow" aria-label="Previous photograph">‹</button><img id="large" alt=""><button id="next" class="viewer-arrow" aria-label="Next photograph">›</button></div><p id="caption" aria-live="polite"></p>
+  </dialog>
+  <noscript><p class="noscript">JavaScript is disabled. <a href="index.html">Home</a> · <a href="projects.html">Projects</a> · <a href="gallery.html">Gallery</a> · <a href="contact.html">Contact</a> · <a href="follow.html">Follow me</a> · <a href="resume.html">Résumé</a> · <a href="certificates.html">Certificates</a> · <a href="journey.html">Learning journey</a></p></noscript>
+</body>
+</html>
